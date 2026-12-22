@@ -4,12 +4,12 @@
       "code": "110020",
       "name": "易方达沪深300ETF联接A",
       "tag": "低费率龙头",
-      "latest_nav": 1.6565,
-      "latest_date": "2026-12-21",
-      "return_1m": 0.96,
-      "return_3m": -10.49,
-      "return_6m": -13.67,
-      "return_1y": -10.05,
+      "latest_nav": 1.6442,
+      "latest_date": "2026-12-22",
+      "return_1m": 0.07,
+      "return_3m": -10.59,
+      "return_6m": -13.88,
+      "return_1y": -10.0,
       "nav_monthly": [
         {
           "month": "2025-12",
@@ -61,7 +61,7 @@
         },
         {
           "month": "2026-12",
-          "nav": 1.6565
+          "nav": 1.6442
         }
       ]
     },
@@ -69,12 +69,12 @@
       "code": "007339",
       "name": "广发沪深300ETF联接A",
       "tag": "规模大流动性好",
-      "latest_nav": 1.6313,
-      "latest_date": "2026-12-21",
-      "return_1m": 0.94,
-      "return_3m": -10.54,
-      "return_6m": -13.76,
-      "return_1y": -10.23,
+      "latest_nav": 1.6192,
+      "latest_date": "2026-12-22",
+      "return_1m": 0.06,
+      "return_3m": -10.64,
+      "return_6m": -13.97,
+      "return_1y": -10.18,
       "nav_monthly": [
         {
           "month": "2025-12",
@@ -126,7 +126,7 @@
         },
         {
           "month": "2026-12",
-          "nav": 1.6313
+          "nav": 1.6192
         }
       ]
     }
@@ -136,12 +136,12 @@
       "code": "163116",
       "name": "申万电子行业指数A",
       "tag": "纯电子行业",
-      "latest_nav": 1.4238,
-      "latest_date": "2026-12-21",
-      "return_1m": 8.55,
-      "return_3m": -25.72,
-      "return_6m": -29.93,
-      "return_1y": -2.18,
+      "latest_nav": 1.3571,
+      "latest_date": "2026-12-22",
+      "return_1m": 2.11,
+      "return_3m": -27.89,
+      "return_6m": -33.33,
+      "return_1y": -4.89,
       "nav_monthly": [
         {
           "month": "2025-12",
@@ -193,7 +193,7 @@
         },
         {
           "month": "2026-12",
-          "nav": 1.4238
+          "nav": 1.3571
         }
       ]
     }
@@ -203,12 +203,12 @@
       "code": "003095",
       "name": "中欧医疗健康混合A",
       "tag": "医药龙头主动基",
-      "latest_nav": 1.8642,
-      "latest_date": "2026-12-21",
-      "return_1m": 7.46,
-      "return_3m": 0.29,
-      "return_6m": 21.46,
-      "return_1y": 0.59,
+      "latest_nav": 1.8518,
+      "latest_date": "2026-12-22",
+      "return_1m": 3.37,
+      "return_3m": -4.73,
+      "return_6m": 20.61,
+      "return_1y": 0.48,
       "nav_monthly": [
         {
           "month": "2025-12",
@@ -260,7 +260,7 @@
         },
         {
           "month": "2026-12",
-          "nav": 1.8642
+          "nav": 1.8518
         }
       ]
     },
@@ -268,12 +268,12 @@
       "code": "001717",
       "name": "工银瑞信前沿医疗A",
       "tag": "医疗主题",
-      "latest_nav": 3.004,
-      "latest_date": "2026-12-21",
-      "return_1m": 8.29,
-      "return_3m": -4.76,
-      "return_6m": 10.69,
-      "return_1y": -8.55,
+      "latest_nav": 2.979,
+      "latest_date": "2026-12-22",
+      "return_1m": 3.91,
+      "return_3m": -8.56,
+      "return_6m": 9.68,
+      "return_1y": -9.09,
       "nav_monthly": [
         {
           "month": "2025-12",
@@ -325,7 +325,7 @@
         },
         {
           "month": "2026-12",
-          "nav": 3.004
+          "nav": 2.979
         }
       ]
     }
@@ -335,10 +335,10 @@
       "code": "011101",
       "name": "天弘中证光伏产业A",
       "tag": "光伏主题",
-      "latest_nav": 1.0393,
-      "latest_date": "2026-12-21",
+      "latest_nav": 1.0394,
+      "latest_date": "2026-12-22",
       "return_1m": 0.11,
-      "return_3m": -0.17,
+      "return_3m": 0.33,
       "return_6m": -1.94,
       "return_1y": 0.25,
       "nav_monthly": [
@@ -392,7 +392,7 @@
         },
         {
           "month": "2026-12",
-          "nav": 1.0393
+          "nav": 1.0394
         }
       ]
     },
@@ -400,12 +400,12 @@
       "code": "160225",
       "name": "国泰国证新能源车A",
       "tag": "新能源车",
-      "latest_nav": 1.3879,
-      "latest_date": "2026-12-21",
-      "return_1m": 3.11,
-      "return_3m": -14.9,
-      "return_6m": -28.5,
-      "return_1y": -28.54,
+      "latest_nav": 1.3805,
+      "latest_date": "2026-12-22",
+      "return_1m": 0.85,
+      "return_3m": -16.09,
+      "return_6m": -28.91,
+      "return_1y": -28.5,
       "nav_monthly": [
         {
           "month": "2025-12",
@@ -457,7 +457,7 @@
         },
         {
           "month": "2026-12",
-          "nav": 1.3879
+          "nav": 1.3805
         }
       ]
     }
@@ -467,12 +467,12 @@
       "code": "161725",
       "name": "招商中证白酒指数",
       "tag": "白酒龙头",
-      "latest_nav": 0.6108,
-      "latest_date": "2026-12-21",
-      "return_1m": 7.18,
-      "return_3m": 14.45,
-      "return_6m": 11.99,
-      "return_1y": -16.69,
+      "latest_nav": 0.6235,
+      "latest_date": "2026-12-22",
+      "return_1m": 9.58,
+      "return_3m": 17.0,
+      "return_6m": 14.32,
+      "return_1y": -14.46,
       "nav_monthly": [
         {
           "month": "2025-12",
@@ -524,7 +524,7 @@
         },
         {
           "month": "2026-12",
-          "nav": 0.6108
+          "nav": 0.6235
         }
       ]
     },
@@ -532,12 +532,12 @@
       "code": "001632",
       "name": "天弘中证食品饮料A",
       "tag": "食品饮料宽基",
-      "latest_nav": 1.9353,
-      "latest_date": "2026-12-21",
-      "return_1m": 5.29,
-      "return_3m": 8.17,
-      "return_6m": 7.33,
-      "return_1y": -8.77,
+      "latest_nav": 1.9585,
+      "latest_date": "2026-12-22",
+      "return_1m": 6.64,
+      "return_3m": 9.32,
+      "return_6m": 8.63,
+      "return_1y": -6.97,
       "nav_monthly": [
         {
           "month": "2025-12",
@@ -589,7 +589,7 @@
         },
         {
           "month": "2026-12",
-          "nav": 1.9353
+          "nav": 1.9585
         }
       ]
     }
@@ -599,12 +599,12 @@
       "code": "240019",
       "name": "华宝中证银行ETF联接A",
       "tag": "银行ETF",
-      "latest_nav": 1.7497,
-      "latest_date": "2026-12-21",
-      "return_1m": -4.16,
-      "return_3m": 3.9,
-      "return_6m": 9.29,
-      "return_1y": 8.26,
+      "latest_nav": 1.7736,
+      "latest_date": "2026-12-22",
+      "return_1m": -2.09,
+      "return_3m": 4.51,
+      "return_6m": 11.09,
+      "return_1y": 9.41,
       "nav_monthly": [
         {
           "month": "2025-12",
@@ -656,7 +656,7 @@
         },
         {
           "month": "2026-12",
-          "nav": 1.7497
+          "nav": 1.7736
         }
       ]
     }
@@ -666,12 +666,12 @@
       "code": "007817",
       "name": "国泰通信设备ETF联接A",
       "tag": "通信设备",
-      "latest_nav": 2.478,
-      "latest_date": "2026-12-21",
-      "return_1m": 15.72,
-      "return_3m": -35.49,
-      "return_6m": -45.22,
-      "return_1y": -14.32,
+      "latest_nav": 2.3183,
+      "latest_date": "2026-12-22",
+      "return_1m": 3.53,
+      "return_3m": -38.02,
+      "return_6m": -47.93,
+      "return_1y": -16.98,
       "nav_monthly": [
         {
           "month": "2025-12",
@@ -723,7 +723,7 @@
         },
         {
           "month": "2026-12",
-          "nav": 2.478
+          "nav": 2.3183
         }
       ]
     },
@@ -731,12 +731,12 @@
       "code": "008086",
       "name": "华夏5G通信ETF联接A",
       "tag": "5G主题",
-      "latest_nav": 1.9196,
-      "latest_date": "2026-12-21",
-      "return_1m": 12.39,
-      "return_3m": -36.0,
-      "return_6m": -43.86,
-      "return_1y": -11.99,
+      "latest_nav": 1.8086,
+      "latest_date": "2026-12-22",
+      "return_1m": 1.72,
+      "return_3m": -38.01,
+      "return_6m": -46.38,
+      "return_1y": -14.51,
       "nav_monthly": [
         {
           "month": "2025-12",
@@ -788,7 +788,7 @@
         },
         {
           "month": "2026-12",
-          "nav": 1.9196
+          "nav": 1.8086
         }
       ]
     }
@@ -798,12 +798,12 @@
       "code": "160626",
       "name": "鹏华中证信息技术A",
       "tag": "信息技术",
-      "latest_nav": 1.269,
-      "latest_date": "2026-12-21",
-      "return_1m": 7.9,
-      "return_3m": -19.41,
-      "return_6m": -24.58,
-      "return_1y": -2.37,
+      "latest_nav": 1.2231,
+      "latest_date": "2026-12-22",
+      "return_1m": 2.75,
+      "return_3m": -21.23,
+      "return_6m": -26.93,
+      "return_1y": -4.29,
       "nav_monthly": [
         {
           "month": "2025-12",
@@ -855,7 +855,7 @@
         },
         {
           "month": "2026-12",
-          "nav": 1.269
+          "nav": 1.2231
         }
       ]
     },
@@ -863,12 +863,12 @@
       "code": "000942",
       "name": "广发信息技术联接A",
       "tag": "计算机",
-      "latest_nav": 1.5048,
-      "latest_date": "2026-12-21",
-      "return_1m": 6.66,
-      "return_3m": -20.69,
-      "return_6m": -26.23,
-      "return_1y": -5.05,
+      "latest_nav": 1.4487,
+      "latest_date": "2026-12-22",
+      "return_1m": 1.42,
+      "return_3m": -22.58,
+      "return_6m": -28.72,
+      "return_1y": -7.05,
       "nav_monthly": [
         {
           "month": "2025-12",
@@ -920,7 +920,7 @@
         },
         {
           "month": "2026-12",
-          "nav": 1.5048
+          "nav": 1.4487
         }
       ]
     }
@@ -930,12 +930,12 @@
       "code": "165520",
       "name": "中信保诚中证800有色A",
       "tag": "有色金属",
-      "latest_nav": 2.1538,
-      "latest_date": "2026-12-21",
-      "return_1m": 6.83,
-      "return_3m": -21.68,
-      "return_6m": -21.19,
-      "return_1y": -19.02,
+      "latest_nav": 2.1523,
+      "latest_date": "2026-12-22",
+      "return_1m": 3.81,
+      "return_3m": -21.24,
+      "return_6m": -22.57,
+      "return_1y": -18.48,
       "nav_monthly": [
         {
           "month": "2025-12",
@@ -987,7 +987,7 @@
         },
         {
           "month": "2026-12",
-          "nav": 2.1538
+          "nav": 2.1523
         }
       ]
     }
