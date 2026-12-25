@@ -1,0 +1,413 @@
+{
+  "meta": {
+    "date": "2026-12-25",
+    "generated_at": "2026-12-25T15:32:52.619513",
+    "version": "1.0.0"
+  },
+  "signal": {
+    "level": "normal",
+    "label": "正常定投",
+    "color": "blue",
+    "score": 52.8,
+    "coefficient": 1.0,
+    "dimensions": {
+      "valuation": {
+        "score": 50,
+        "weight": 0.3,
+        "detail": "沪深300 PE=13.37, 处于近10年52%分位"
+      },
+      "fundamentals": {
+        "score": 60,
+        "weight": 0.2,
+        "detail": "PMI=49.4, CPI=0.6%"
+      },
+      "trend": {
+        "score": 50,
+        "weight": 0.15,
+        "detail": "数据暂缺"
+      },
+      "sentiment": {
+        "score": 55,
+        "weight": 0.15,
+        "detail": "北向资金近20日净买入0亿, 两融余额11625亿"
+      },
+      "balance": {
+        "score": 50,
+        "weight": 0.2,
+        "detail": "使用默认值"
+      }
+    }
+  },
+  "sectors_realtime": [],
+  "sw_valuation": [],
+  "index_valuation": {
+    "沪深300": {
+      "pe": 13.37,
+      "pe_percentile": 52.11,
+      "pb": 1.34,
+      "pb_percentile": 17.62,
+      "pe_median": 21.73,
+      "date": "2026-12-25"
+    },
+    "中证500": {
+      "pe": 23.63,
+      "pe_percentile": 35.83,
+      "pb": 1.86,
+      "pb_percentile": 24.58,
+      "pe_median": 25.8,
+      "date": "2026-12-25"
+    }
+  },
+  "sector_advice": [
+    {
+      "name": "沪深300",
+      "code": "000300",
+      "type": "index",
+      "pe_ttm": null,
+      "pb": null,
+      "dividend_yield": null,
+      "rating": "unknown",
+      "recommendation": "数据不足"
+    },
+    {
+      "name": "中证500",
+      "code": "000905",
+      "type": "index",
+      "pe_ttm": null,
+      "pb": null,
+      "dividend_yield": null,
+      "rating": "unknown",
+      "recommendation": "数据不足"
+    },
+    {
+      "name": "电子",
+      "code": "801080",
+      "type": "sw_l1",
+      "pe_ttm": null,
+      "pb": null,
+      "dividend_yield": null,
+      "rating": "unknown",
+      "recommendation": "数据不足"
+    },
+    {
+      "name": "医药生物",
+      "code": "801150",
+      "type": "sw_l1",
+      "pe_ttm": null,
+      "pb": null,
+      "dividend_yield": null,
+      "rating": "unknown",
+      "recommendation": "数据不足"
+    },
+    {
+      "name": "电力设备",
+      "code": "801730",
+      "type": "sw_l1",
+      "pe_ttm": null,
+      "pb": null,
+      "dividend_yield": null,
+      "rating": "unknown",
+      "recommendation": "数据不足"
+    },
+    {
+      "name": "食品饮料",
+      "code": "801120",
+      "type": "sw_l1",
+      "pe_ttm": null,
+      "pb": null,
+      "dividend_yield": null,
+      "rating": "unknown",
+      "recommendation": "数据不足"
+    },
+    {
+      "name": "银行",
+      "code": "801780",
+      "type": "sw_l1",
+      "pe_ttm": null,
+      "pb": null,
+      "dividend_yield": null,
+      "rating": "unknown",
+      "recommendation": "数据不足"
+    },
+    {
+      "name": "通信",
+      "code": "801770",
+      "type": "sw_l1",
+      "pe_ttm": null,
+      "pb": null,
+      "dividend_yield": null,
+      "rating": "unknown",
+      "recommendation": "数据不足"
+    },
+    {
+      "name": "计算机",
+      "code": "801750",
+      "type": "sw_l1",
+      "pe_ttm": null,
+      "pb": null,
+      "dividend_yield": null,
+      "rating": "unknown",
+      "recommendation": "数据不足"
+    },
+    {
+      "name": "有色金属",
+      "code": "801050",
+      "type": "sw_l1",
+      "pe_ttm": null,
+      "pb": null,
+      "dividend_yield": null,
+      "rating": "unknown",
+      "recommendation": "数据不足"
+    }
+  ],
+  "northbound_flow": {
+    "daily": [
+      {
+        "date": "2026-12-24",
+        "net_buy_amount_yi": 0.0
+      },
+      {
+        "date": "2026-12-24",
+        "net_buy_amount_yi": 0.0
+      },
+      {
+        "date": "2026-12-24",
+        "net_buy_amount_yi": 0.0
+      },
+      {
+        "date": "2026-12-24",
+        "net_buy_amount_yi": 0.0
+      },
+      {
+        "date": "2026-12-24",
+        "net_buy_amount_yi": 0.0
+      },
+      {
+        "date": "2026-12-24",
+        "net_buy_amount_yi": -0.0
+      },
+      {
+        "date": "2026-12-23",
+        "net_buy_amount_yi": 0.0
+      },
+      {
+        "date": "2026-12-23",
+        "net_buy_amount_yi": 0.0
+      },
+      {
+        "date": "2026-12-23",
+        "net_buy_amount_yi": 0.0
+      },
+      {
+        "date": "2026-12-23",
+        "net_buy_amount_yi": 0.0
+      },
+      {
+        "date": "2026-12-23",
+        "net_buy_amount_yi": -0.0
+      },
+      {
+        "date": "2026-12-23",
+        "net_buy_amount_yi": -0.0
+      },
+      {
+        "date": "2026-12-22",
+        "net_buy_amount_yi": 0.0
+      },
+      {
+        "date": "2026-12-22",
+        "net_buy_amount_yi": 0.0
+      },
+      {
+        "date": "2026-12-22",
+        "net_buy_amount_yi": 0.0
+      },
+      {
+        "date": "2026-12-22",
+        "net_buy_amount_yi": -0.0
+      },
+      {
+        "date": "2026-12-22",
+        "net_buy_amount_yi": 0.0
+      },
+      {
+        "date": "2026-12-22",
+        "net_buy_amount_yi": -0.0
+      },
+      {
+        "date": "2026-12-21",
+        "net_buy_amount_yi": 0.0
+      },
+      {
+        "date": "2026-12-21",
+        "net_buy_amount_yi": 0.0
+      }
+    ],
+    "total_20d_yi": 0.0
+  },
+  "margin_trading": [
+    {
+      "date": "20261218",
+      "margin_balance_yi": 11528.46,
+      "short_balance_yi": 180.25,
+      "total_yi": 11708.71
+    },
+    {
+      "date": "20261217",
+      "margin_balance_yi": 11560.41,
+      "short_balance_yi": 181.68,
+      "total_yi": 11742.09
+    },
+    {
+      "date": "20261216",
+      "margin_balance_yi": 11538.67,
+      "short_balance_yi": 186.04,
+      "total_yi": 11724.71
+    },
+    {
+      "date": "20261215",
+      "margin_balance_yi": 11545.07,
+      "short_balance_yi": 188.17,
+      "total_yi": 11733.24
+    },
+    {
+      "date": "20261214",
+      "margin_balance_yi": 11535.36,
+      "short_balance_yi": 189.7,
+      "total_yi": 11725.06
+    },
+    {
+      "date": "20261211",
+      "margin_balance_yi": 11515.62,
+      "short_balance_yi": 189.08,
+      "total_yi": 11704.71
+    },
+    {
+      "date": "20261210",
+      "margin_balance_yi": 11545.27,
+      "short_balance_yi": 192.24,
+      "total_yi": 11737.5
+    },
+    {
+      "date": "20261209",
+      "margin_balance_yi": 11490.94,
+      "short_balance_yi": 194.72,
+      "total_yi": 11685.66
+    },
+    {
+      "date": "20261208",
+      "margin_balance_yi": 11484.07,
+      "short_balance_yi": 193.87,
+      "total_yi": 11677.93
+    },
+    {
+      "date": "20261207",
+      "margin_balance_yi": 11433.99,
+      "short_balance_yi": 191.32,
+      "total_yi": 11625.32
+    }
+  ],
+  "macro": {
+    "cpi": [
+      {
+        "date": "2026-11-01",
+        "yoy": 0.6
+      },
+      {
+        "date": "2026-10-01",
+        "yoy": 0.7
+      },
+      {
+        "date": "2026-09-01",
+        "yoy": 0.9
+      },
+      {
+        "date": "2026-08-01",
+        "yoy": 0.8
+      },
+      {
+        "date": "2026-07-01",
+        "yoy": 0.5
+      },
+      {
+        "date": "2026-06-01",
+        "yoy": 1.0
+      },
+      {
+        "date": "2026-05-01",
+        "yoy": 1.2
+      },
+      {
+        "date": "2026-04-01",
+        "yoy": 1.2
+      },
+      {
+        "date": "2026-03-01",
+        "yoy": 1.0
+      },
+      {
+        "date": "2026-02-01",
+        "yoy": 1.3
+      },
+      {
+        "date": "2026-01-01",
+        "yoy": 0.2
+      },
+      {
+        "date": "2025-12-01",
+        "yoy": 0.8
+      }
+    ],
+    "pmi": [
+      {
+        "date": "2026-11-01",
+        "manufacturing": 49.4
+      },
+      {
+        "date": "2026-10-01",
+        "manufacturing": 49.3
+      },
+      {
+        "date": "2026-09-01",
+        "manufacturing": 50.1
+      },
+      {
+        "date": "2026-08-01",
+        "manufacturing": 49.8
+      },
+      {
+        "date": "2026-07-01",
+        "manufacturing": 49.2
+      },
+      {
+        "date": "2026-06-01",
+        "manufacturing": 50.3
+      },
+      {
+        "date": "2026-05-01",
+        "manufacturing": 50.0
+      },
+      {
+        "date": "2026-04-01",
+        "manufacturing": 50.3
+      },
+      {
+        "date": "2026-03-01",
+        "manufacturing": 50.4
+      },
+      {
+        "date": "2026-02-01",
+        "manufacturing": 49.0
+      },
+      {
+        "date": "2026-01-01",
+        "manufacturing": 49.3
+      },
+      {
+        "date": "2025-12-01",
+        "manufacturing": 50.1
+      }
+    ]
+  },
+  "kline_hs300": null
+}
